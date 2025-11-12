@@ -1,0 +1,167 @@
+{
+  "source_base_path": "C:/Users/c7365204/Documents/Documentation",
+  "xrefmap": "xrefmap.yml",
+  "files": [
+    {
+      "type": "Resource",
+      "output": {
+        "resource": {
+          "relative_path": "index.json"
+        }
+      }
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/WinFormsApp1.AppCanvas.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/WinFormsApp1.AppCanvas.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "WinFormsApp1.AppCanvas",
+      "Summary": "<p sourcefile=\"api/WinFormsApp1.AppCanvas.yml\" sourcestartlinenumber=\"1\">Represents the drawing canvas used by the BOOSE system.\nHandles drawing operations, shape rendering, text output,\nand error message display directly on the canvas.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/WinFormsApp1.AppCircle.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/WinFormsApp1.AppCircle.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "WinFormsApp1.AppCircle",
+      "Summary": "<p sourcefile=\"api/WinFormsApp1.AppCircle.yml\" sourcestartlinenumber=\"1\">Represents a custom BOOSE command that draws a circle on the canvas.\nInherits from <xref href=\"BOOSE.CommandOneParameter\" data-throw-if-not-resolved=\"false\"></xref> since it requires a single parameter (radius).</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/WinFormsApp1.AppCommandFactory.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/WinFormsApp1.AppCommandFactory.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "WinFormsApp1.AppCommandFactory",
+      "Summary": "<p sourcefile=\"api/WinFormsApp1.AppCommandFactory.yml\" sourcestartlinenumber=\"1\">A custom command factory for creating BOOSE command objects.\nExtends the base <xref href=\"BOOSE.CommandFactory\" data-throw-if-not-resolved=\"false\"></xref> to include user-defined\ncommands specific to this application (e.g., <code>AppCircle</code>, <code>AppMoveto</code>, <code>AppRect</code>).</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/WinFormsApp1.AppMoveto.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/WinFormsApp1.AppMoveto.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "WinFormsApp1.AppMoveto",
+      "Summary": "<p sourcefile=\"api/WinFormsApp1.AppMoveto.yml\" sourcestartlinenumber=\"1\">Represents a custom BOOSE command that moves the pen\nto a specified position on the canvas without drawing.\nInherits from <xref href=\"BOOSE.CommandTwoParameters\" data-throw-if-not-resolved=\"false\"></xref> since it\nrequires two parameters (X and Y coordinates).</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/WinFormsApp1.AppRect.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/WinFormsApp1.AppRect.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "WinFormsApp1.AppRect",
+      "Summary": "<p sourcefile=\"api/WinFormsApp1.AppRect.yml\" sourcestartlinenumber=\"1\">Represents a custom BOOSE command that draws a rectangle on the canvas.\nInherits from <xref href=\"BOOSE.CommandTwoParameters\" data-throw-if-not-resolved=\"false\"></xref> since it requires\ntwo parameters: width and height.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/WinFormsApp1.CanvasException.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/WinFormsApp1.CanvasException.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "WinFormsApp1.CanvasException",
+      "Summary": "<p sourcefile=\"api/WinFormsApp1.CanvasException.yml\" sourcestartlinenumber=\"1\">Represents errors that occur during canvas operations in the BOOSE system.\nThis custom exception is used to handle invalid drawing actions such as\nout-of-bounds coordinates or invalid shape sizes.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/WinFormsApp1.Form1.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/WinFormsApp1.Form1.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "WinFormsApp1.Form1",
+      "Summary": "<p sourcefile=\"api/WinFormsApp1.Form1.yml\" sourcestartlinenumber=\"1\">The main form class for the BOOSE practice application.\nIt initializes the BOOSE system components and handles\nprogram execution, drawing, and error handling.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/WinFormsApp1.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/WinFormsApp1.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "WinFormsApp1",
+      "Summary": null
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "api/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/toc.html"
+        },
+        ".json": {
+          "relative_path": "api/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "index.md",
+      "output": {
+        ".html": {
+          "relative_path": "index.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "toc.html"
+        },
+        ".json": {
+          "relative_path": "toc.json"
+        }
+      },
+      "version": ""
+    }
+  ],
+  "groups": [
+    {
+      "xrefmap": "xrefmap.yml"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+### YamlMime:TableOfContent
+items:
+- uid: WinFormsApp1
+  name: WinFormsApp1
+  type: Namespace
+  items:
+  - uid: WinFormsApp1.AppCanvas
+    name: AppCanvas
+    type: Class
+  - uid: WinFormsApp1.AppCircle
+    name: AppCircle
+    type: Class
+  - uid: WinFormsApp1.AppCommandFactory
+    name: AppCommandFactory
+    type: Class
+  - uid: WinFormsApp1.AppMoveto
+    name: AppMoveto
+    type: Class
+  - uid: WinFormsApp1.AppRect
+    name: AppRect
+    type: Class
+  - uid: WinFormsApp1.CanvasException
+    name: CanvasException
+    type: Class
+  - uid: WinFormsApp1.Form1
+    name: Form1
+    type: Class
+memberLayout: SamePage

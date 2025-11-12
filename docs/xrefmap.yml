@@ -1,0 +1,501 @@
+### YamlMime:XRefMap
+sorted: true
+references:
+- uid: WinFormsApp1
+  name: WinFormsApp1
+  href: api/WinFormsApp1.html
+  commentId: N:WinFormsApp1
+  fullName: WinFormsApp1
+  nameWithType: WinFormsApp1
+- uid: WinFormsApp1.AppCanvas
+  name: AppCanvas
+  href: api/WinFormsApp1.AppCanvas.html
+  commentId: T:WinFormsApp1.AppCanvas
+  fullName: WinFormsApp1.AppCanvas
+  nameWithType: AppCanvas
+- uid: WinFormsApp1.AppCanvas.#ctor(System.Int32,System.Int32)
+  name: AppCanvas(int, int)
+  href: api/WinFormsApp1.AppCanvas.html#WinFormsApp1_AppCanvas__ctor_System_Int32_System_Int32_
+  commentId: M:WinFormsApp1.AppCanvas.#ctor(System.Int32,System.Int32)
+  name.vb: New(Integer, Integer)
+  fullName: WinFormsApp1.AppCanvas.AppCanvas(int, int)
+  fullName.vb: WinFormsApp1.AppCanvas.New(Integer, Integer)
+  nameWithType: AppCanvas.AppCanvas(int, int)
+  nameWithType.vb: AppCanvas.New(Integer, Integer)
+- uid: WinFormsApp1.AppCanvas.#ctor*
+  name: AppCanvas
+  href: api/WinFormsApp1.AppCanvas.html#WinFormsApp1_AppCanvas__ctor_
+  commentId: Overload:WinFormsApp1.AppCanvas.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: WinFormsApp1.AppCanvas.AppCanvas
+  fullName.vb: WinFormsApp1.AppCanvas.New
+  nameWithType: AppCanvas.AppCanvas
+  nameWithType.vb: AppCanvas.New
+- uid: WinFormsApp1.AppCanvas.Circle(System.Int32,System.Boolean)
+  name: Circle(int, bool)
+  href: api/WinFormsApp1.AppCanvas.html#WinFormsApp1_AppCanvas_Circle_System_Int32_System_Boolean_
+  commentId: M:WinFormsApp1.AppCanvas.Circle(System.Int32,System.Boolean)
+  name.vb: Circle(Integer, Boolean)
+  fullName: WinFormsApp1.AppCanvas.Circle(int, bool)
+  fullName.vb: WinFormsApp1.AppCanvas.Circle(Integer, Boolean)
+  nameWithType: AppCanvas.Circle(int, bool)
+  nameWithType.vb: AppCanvas.Circle(Integer, Boolean)
+- uid: WinFormsApp1.AppCanvas.Circle*
+  name: Circle
+  href: api/WinFormsApp1.AppCanvas.html#WinFormsApp1_AppCanvas_Circle_
+  commentId: Overload:WinFormsApp1.AppCanvas.Circle
+  isSpec: "True"
+  fullName: WinFormsApp1.AppCanvas.Circle
+  nameWithType: AppCanvas.Circle
+- uid: WinFormsApp1.AppCanvas.Clear
+  name: Clear()
+  href: api/WinFormsApp1.AppCanvas.html#WinFormsApp1_AppCanvas_Clear
+  commentId: M:WinFormsApp1.AppCanvas.Clear
+  fullName: WinFormsApp1.AppCanvas.Clear()
+  nameWithType: AppCanvas.Clear()
+- uid: WinFormsApp1.AppCanvas.Clear*
+  name: Clear
+  href: api/WinFormsApp1.AppCanvas.html#WinFormsApp1_AppCanvas_Clear_
+  commentId: Overload:WinFormsApp1.AppCanvas.Clear
+  isSpec: "True"
+  fullName: WinFormsApp1.AppCanvas.Clear
+  nameWithType: AppCanvas.Clear
+- uid: WinFormsApp1.AppCanvas.DrawTo(System.Int32,System.Int32)
+  name: DrawTo(int, int)
+  href: api/WinFormsApp1.AppCanvas.html#WinFormsApp1_AppCanvas_DrawTo_System_Int32_System_Int32_
+  commentId: M:WinFormsApp1.AppCanvas.DrawTo(System.Int32,System.Int32)
+  name.vb: DrawTo(Integer, Integer)
+  fullName: WinFormsApp1.AppCanvas.DrawTo(int, int)
+  fullName.vb: WinFormsApp1.AppCanvas.DrawTo(Integer, Integer)
+  nameWithType: AppCanvas.DrawTo(int, int)
+  nameWithType.vb: AppCanvas.DrawTo(Integer, Integer)
+- uid: WinFormsApp1.AppCanvas.DrawTo*
+  name: DrawTo
+  href: api/WinFormsApp1.AppCanvas.html#WinFormsApp1_AppCanvas_DrawTo_
+  commentId: Overload:WinFormsApp1.AppCanvas.DrawTo
+  isSpec: "True"
+  fullName: WinFormsApp1.AppCanvas.DrawTo
+  nameWithType: AppCanvas.DrawTo
+- uid: WinFormsApp1.AppCanvas.MoveTo(System.Int32,System.Int32)
+  name: MoveTo(int, int)
+  href: api/WinFormsApp1.AppCanvas.html#WinFormsApp1_AppCanvas_MoveTo_System_Int32_System_Int32_
+  commentId: M:WinFormsApp1.AppCanvas.MoveTo(System.Int32,System.Int32)
+  name.vb: MoveTo(Integer, Integer)
+  fullName: WinFormsApp1.AppCanvas.MoveTo(int, int)
+  fullName.vb: WinFormsApp1.AppCanvas.MoveTo(Integer, Integer)
+  nameWithType: AppCanvas.MoveTo(int, int)
+  nameWithType.vb: AppCanvas.MoveTo(Integer, Integer)
+- uid: WinFormsApp1.AppCanvas.MoveTo*
+  name: MoveTo
+  href: api/WinFormsApp1.AppCanvas.html#WinFormsApp1_AppCanvas_MoveTo_
+  commentId: Overload:WinFormsApp1.AppCanvas.MoveTo
+  isSpec: "True"
+  fullName: WinFormsApp1.AppCanvas.MoveTo
+  nameWithType: AppCanvas.MoveTo
+- uid: WinFormsApp1.AppCanvas.PenColour
+  name: PenColour
+  href: api/WinFormsApp1.AppCanvas.html#WinFormsApp1_AppCanvas_PenColour
+  commentId: P:WinFormsApp1.AppCanvas.PenColour
+  fullName: WinFormsApp1.AppCanvas.PenColour
+  nameWithType: AppCanvas.PenColour
+- uid: WinFormsApp1.AppCanvas.PenColour*
+  name: PenColour
+  href: api/WinFormsApp1.AppCanvas.html#WinFormsApp1_AppCanvas_PenColour_
+  commentId: Overload:WinFormsApp1.AppCanvas.PenColour
+  isSpec: "True"
+  fullName: WinFormsApp1.AppCanvas.PenColour
+  nameWithType: AppCanvas.PenColour
+- uid: WinFormsApp1.AppCanvas.Rect(System.Int32,System.Int32,System.Boolean)
+  name: Rect(int, int, bool)
+  href: api/WinFormsApp1.AppCanvas.html#WinFormsApp1_AppCanvas_Rect_System_Int32_System_Int32_System_Boolean_
+  commentId: M:WinFormsApp1.AppCanvas.Rect(System.Int32,System.Int32,System.Boolean)
+  name.vb: Rect(Integer, Integer, Boolean)
+  fullName: WinFormsApp1.AppCanvas.Rect(int, int, bool)
+  fullName.vb: WinFormsApp1.AppCanvas.Rect(Integer, Integer, Boolean)
+  nameWithType: AppCanvas.Rect(int, int, bool)
+  nameWithType.vb: AppCanvas.Rect(Integer, Integer, Boolean)
+- uid: WinFormsApp1.AppCanvas.Rect*
+  name: Rect
+  href: api/WinFormsApp1.AppCanvas.html#WinFormsApp1_AppCanvas_Rect_
+  commentId: Overload:WinFormsApp1.AppCanvas.Rect
+  isSpec: "True"
+  fullName: WinFormsApp1.AppCanvas.Rect
+  nameWithType: AppCanvas.Rect
+- uid: WinFormsApp1.AppCanvas.Reset
+  name: Reset()
+  href: api/WinFormsApp1.AppCanvas.html#WinFormsApp1_AppCanvas_Reset
+  commentId: M:WinFormsApp1.AppCanvas.Reset
+  fullName: WinFormsApp1.AppCanvas.Reset()
+  nameWithType: AppCanvas.Reset()
+- uid: WinFormsApp1.AppCanvas.Reset*
+  name: Reset
+  href: api/WinFormsApp1.AppCanvas.html#WinFormsApp1_AppCanvas_Reset_
+  commentId: Overload:WinFormsApp1.AppCanvas.Reset
+  isSpec: "True"
+  fullName: WinFormsApp1.AppCanvas.Reset
+  nameWithType: AppCanvas.Reset
+- uid: WinFormsApp1.AppCanvas.Set(System.Int32,System.Int32)
+  name: Set(int, int)
+  href: api/WinFormsApp1.AppCanvas.html#WinFormsApp1_AppCanvas_Set_System_Int32_System_Int32_
+  commentId: M:WinFormsApp1.AppCanvas.Set(System.Int32,System.Int32)
+  name.vb: Set(Integer, Integer)
+  fullName: WinFormsApp1.AppCanvas.Set(int, int)
+  fullName.vb: WinFormsApp1.AppCanvas.Set(Integer, Integer)
+  nameWithType: AppCanvas.Set(int, int)
+  nameWithType.vb: AppCanvas.Set(Integer, Integer)
+- uid: WinFormsApp1.AppCanvas.Set*
+  name: Set
+  href: api/WinFormsApp1.AppCanvas.html#WinFormsApp1_AppCanvas_Set_
+  commentId: Overload:WinFormsApp1.AppCanvas.Set
+  isSpec: "True"
+  fullName: WinFormsApp1.AppCanvas.Set
+  nameWithType: AppCanvas.Set
+- uid: WinFormsApp1.AppCanvas.SetColour(System.Int32,System.Int32,System.Int32)
+  name: SetColour(int, int, int)
+  href: api/WinFormsApp1.AppCanvas.html#WinFormsApp1_AppCanvas_SetColour_System_Int32_System_Int32_System_Int32_
+  commentId: M:WinFormsApp1.AppCanvas.SetColour(System.Int32,System.Int32,System.Int32)
+  name.vb: SetColour(Integer, Integer, Integer)
+  fullName: WinFormsApp1.AppCanvas.SetColour(int, int, int)
+  fullName.vb: WinFormsApp1.AppCanvas.SetColour(Integer, Integer, Integer)
+  nameWithType: AppCanvas.SetColour(int, int, int)
+  nameWithType.vb: AppCanvas.SetColour(Integer, Integer, Integer)
+- uid: WinFormsApp1.AppCanvas.SetColour*
+  name: SetColour
+  href: api/WinFormsApp1.AppCanvas.html#WinFormsApp1_AppCanvas_SetColour_
+  commentId: Overload:WinFormsApp1.AppCanvas.SetColour
+  isSpec: "True"
+  fullName: WinFormsApp1.AppCanvas.SetColour
+  nameWithType: AppCanvas.SetColour
+- uid: WinFormsApp1.AppCanvas.Tri(System.Int32,System.Int32)
+  name: Tri(int, int)
+  href: api/WinFormsApp1.AppCanvas.html#WinFormsApp1_AppCanvas_Tri_System_Int32_System_Int32_
+  commentId: M:WinFormsApp1.AppCanvas.Tri(System.Int32,System.Int32)
+  name.vb: Tri(Integer, Integer)
+  fullName: WinFormsApp1.AppCanvas.Tri(int, int)
+  fullName.vb: WinFormsApp1.AppCanvas.Tri(Integer, Integer)
+  nameWithType: AppCanvas.Tri(int, int)
+  nameWithType.vb: AppCanvas.Tri(Integer, Integer)
+- uid: WinFormsApp1.AppCanvas.Tri*
+  name: Tri
+  href: api/WinFormsApp1.AppCanvas.html#WinFormsApp1_AppCanvas_Tri_
+  commentId: Overload:WinFormsApp1.AppCanvas.Tri
+  isSpec: "True"
+  fullName: WinFormsApp1.AppCanvas.Tri
+  nameWithType: AppCanvas.Tri
+- uid: WinFormsApp1.AppCanvas.WriteExceptionMessage(System.String)
+  name: WriteExceptionMessage(string)
+  href: api/WinFormsApp1.AppCanvas.html#WinFormsApp1_AppCanvas_WriteExceptionMessage_System_String_
+  commentId: M:WinFormsApp1.AppCanvas.WriteExceptionMessage(System.String)
+  name.vb: WriteExceptionMessage(String)
+  fullName: WinFormsApp1.AppCanvas.WriteExceptionMessage(string)
+  fullName.vb: WinFormsApp1.AppCanvas.WriteExceptionMessage(String)
+  nameWithType: AppCanvas.WriteExceptionMessage(string)
+  nameWithType.vb: AppCanvas.WriteExceptionMessage(String)
+- uid: WinFormsApp1.AppCanvas.WriteExceptionMessage*
+  name: WriteExceptionMessage
+  href: api/WinFormsApp1.AppCanvas.html#WinFormsApp1_AppCanvas_WriteExceptionMessage_
+  commentId: Overload:WinFormsApp1.AppCanvas.WriteExceptionMessage
+  isSpec: "True"
+  fullName: WinFormsApp1.AppCanvas.WriteExceptionMessage
+  nameWithType: AppCanvas.WriteExceptionMessage
+- uid: WinFormsApp1.AppCanvas.WriteText(System.String)
+  name: WriteText(string)
+  href: api/WinFormsApp1.AppCanvas.html#WinFormsApp1_AppCanvas_WriteText_System_String_
+  commentId: M:WinFormsApp1.AppCanvas.WriteText(System.String)
+  name.vb: WriteText(String)
+  fullName: WinFormsApp1.AppCanvas.WriteText(string)
+  fullName.vb: WinFormsApp1.AppCanvas.WriteText(String)
+  nameWithType: AppCanvas.WriteText(string)
+  nameWithType.vb: AppCanvas.WriteText(String)
+- uid: WinFormsApp1.AppCanvas.WriteText*
+  name: WriteText
+  href: api/WinFormsApp1.AppCanvas.html#WinFormsApp1_AppCanvas_WriteText_
+  commentId: Overload:WinFormsApp1.AppCanvas.WriteText
+  isSpec: "True"
+  fullName: WinFormsApp1.AppCanvas.WriteText
+  nameWithType: AppCanvas.WriteText
+- uid: WinFormsApp1.AppCanvas.Xpos
+  name: Xpos
+  href: api/WinFormsApp1.AppCanvas.html#WinFormsApp1_AppCanvas_Xpos
+  commentId: P:WinFormsApp1.AppCanvas.Xpos
+  fullName: WinFormsApp1.AppCanvas.Xpos
+  nameWithType: AppCanvas.Xpos
+- uid: WinFormsApp1.AppCanvas.Xpos*
+  name: Xpos
+  href: api/WinFormsApp1.AppCanvas.html#WinFormsApp1_AppCanvas_Xpos_
+  commentId: Overload:WinFormsApp1.AppCanvas.Xpos
+  isSpec: "True"
+  fullName: WinFormsApp1.AppCanvas.Xpos
+  nameWithType: AppCanvas.Xpos
+- uid: WinFormsApp1.AppCanvas.Ypos
+  name: Ypos
+  href: api/WinFormsApp1.AppCanvas.html#WinFormsApp1_AppCanvas_Ypos
+  commentId: P:WinFormsApp1.AppCanvas.Ypos
+  fullName: WinFormsApp1.AppCanvas.Ypos
+  nameWithType: AppCanvas.Ypos
+- uid: WinFormsApp1.AppCanvas.Ypos*
+  name: Ypos
+  href: api/WinFormsApp1.AppCanvas.html#WinFormsApp1_AppCanvas_Ypos_
+  commentId: Overload:WinFormsApp1.AppCanvas.Ypos
+  isSpec: "True"
+  fullName: WinFormsApp1.AppCanvas.Ypos
+  nameWithType: AppCanvas.Ypos
+- uid: WinFormsApp1.AppCanvas.getBitmap
+  name: getBitmap()
+  href: api/WinFormsApp1.AppCanvas.html#WinFormsApp1_AppCanvas_getBitmap
+  commentId: M:WinFormsApp1.AppCanvas.getBitmap
+  fullName: WinFormsApp1.AppCanvas.getBitmap()
+  nameWithType: AppCanvas.getBitmap()
+- uid: WinFormsApp1.AppCanvas.getBitmap*
+  name: getBitmap
+  href: api/WinFormsApp1.AppCanvas.html#WinFormsApp1_AppCanvas_getBitmap_
+  commentId: Overload:WinFormsApp1.AppCanvas.getBitmap
+  isSpec: "True"
+  fullName: WinFormsApp1.AppCanvas.getBitmap
+  nameWithType: AppCanvas.getBitmap
+- uid: WinFormsApp1.AppCircle
+  name: AppCircle
+  href: api/WinFormsApp1.AppCircle.html
+  commentId: T:WinFormsApp1.AppCircle
+  fullName: WinFormsApp1.AppCircle
+  nameWithType: AppCircle
+- uid: WinFormsApp1.AppCircle.#ctor
+  name: AppCircle()
+  href: api/WinFormsApp1.AppCircle.html#WinFormsApp1_AppCircle__ctor
+  commentId: M:WinFormsApp1.AppCircle.#ctor
+  name.vb: New()
+  fullName: WinFormsApp1.AppCircle.AppCircle()
+  fullName.vb: WinFormsApp1.AppCircle.New()
+  nameWithType: AppCircle.AppCircle()
+  nameWithType.vb: AppCircle.New()
+- uid: WinFormsApp1.AppCircle.#ctor(BOOSE.Canvas,System.Int32)
+  name: AppCircle(Canvas, int)
+  href: api/WinFormsApp1.AppCircle.html#WinFormsApp1_AppCircle__ctor_BOOSE_Canvas_System_Int32_
+  commentId: M:WinFormsApp1.AppCircle.#ctor(BOOSE.Canvas,System.Int32)
+  name.vb: New(Canvas, Integer)
+  fullName: WinFormsApp1.AppCircle.AppCircle(BOOSE.Canvas, int)
+  fullName.vb: WinFormsApp1.AppCircle.New(BOOSE.Canvas, Integer)
+  nameWithType: AppCircle.AppCircle(Canvas, int)
+  nameWithType.vb: AppCircle.New(Canvas, Integer)
+- uid: WinFormsApp1.AppCircle.#ctor*
+  name: AppCircle
+  href: api/WinFormsApp1.AppCircle.html#WinFormsApp1_AppCircle__ctor_
+  commentId: Overload:WinFormsApp1.AppCircle.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: WinFormsApp1.AppCircle.AppCircle
+  fullName.vb: WinFormsApp1.AppCircle.New
+  nameWithType: AppCircle.AppCircle
+  nameWithType.vb: AppCircle.New
+- uid: WinFormsApp1.AppCircle.CheckParameters(System.String[])
+  name: CheckParameters(string[])
+  href: api/WinFormsApp1.AppCircle.html#WinFormsApp1_AppCircle_CheckParameters_System_String___
+  commentId: M:WinFormsApp1.AppCircle.CheckParameters(System.String[])
+  name.vb: CheckParameters(String())
+  fullName: WinFormsApp1.AppCircle.CheckParameters(string[])
+  fullName.vb: WinFormsApp1.AppCircle.CheckParameters(String())
+  nameWithType: AppCircle.CheckParameters(string[])
+  nameWithType.vb: AppCircle.CheckParameters(String())
+- uid: WinFormsApp1.AppCircle.CheckParameters*
+  name: CheckParameters
+  href: api/WinFormsApp1.AppCircle.html#WinFormsApp1_AppCircle_CheckParameters_
+  commentId: Overload:WinFormsApp1.AppCircle.CheckParameters
+  isSpec: "True"
+  fullName: WinFormsApp1.AppCircle.CheckParameters
+  nameWithType: AppCircle.CheckParameters
+- uid: WinFormsApp1.AppCircle.Execute
+  name: Execute()
+  href: api/WinFormsApp1.AppCircle.html#WinFormsApp1_AppCircle_Execute
+  commentId: M:WinFormsApp1.AppCircle.Execute
+  fullName: WinFormsApp1.AppCircle.Execute()
+  nameWithType: AppCircle.Execute()
+- uid: WinFormsApp1.AppCircle.Execute*
+  name: Execute
+  href: api/WinFormsApp1.AppCircle.html#WinFormsApp1_AppCircle_Execute_
+  commentId: Overload:WinFormsApp1.AppCircle.Execute
+  isSpec: "True"
+  fullName: WinFormsApp1.AppCircle.Execute
+  nameWithType: AppCircle.Execute
+- uid: WinFormsApp1.AppCommandFactory
+  name: AppCommandFactory
+  href: api/WinFormsApp1.AppCommandFactory.html
+  commentId: T:WinFormsApp1.AppCommandFactory
+  fullName: WinFormsApp1.AppCommandFactory
+  nameWithType: AppCommandFactory
+- uid: WinFormsApp1.AppCommandFactory.MakeCommand(System.String)
+  name: MakeCommand(string)
+  href: api/WinFormsApp1.AppCommandFactory.html#WinFormsApp1_AppCommandFactory_MakeCommand_System_String_
+  commentId: M:WinFormsApp1.AppCommandFactory.MakeCommand(System.String)
+  name.vb: MakeCommand(String)
+  fullName: WinFormsApp1.AppCommandFactory.MakeCommand(string)
+  fullName.vb: WinFormsApp1.AppCommandFactory.MakeCommand(String)
+  nameWithType: AppCommandFactory.MakeCommand(string)
+  nameWithType.vb: AppCommandFactory.MakeCommand(String)
+- uid: WinFormsApp1.AppCommandFactory.MakeCommand*
+  name: MakeCommand
+  href: api/WinFormsApp1.AppCommandFactory.html#WinFormsApp1_AppCommandFactory_MakeCommand_
+  commentId: Overload:WinFormsApp1.AppCommandFactory.MakeCommand
+  isSpec: "True"
+  fullName: WinFormsApp1.AppCommandFactory.MakeCommand
+  nameWithType: AppCommandFactory.MakeCommand
+- uid: WinFormsApp1.AppMoveto
+  name: AppMoveto
+  href: api/WinFormsApp1.AppMoveto.html
+  commentId: T:WinFormsApp1.AppMoveto
+  fullName: WinFormsApp1.AppMoveto
+  nameWithType: AppMoveto
+- uid: WinFormsApp1.AppMoveto.#ctor
+  name: AppMoveto()
+  href: api/WinFormsApp1.AppMoveto.html#WinFormsApp1_AppMoveto__ctor
+  commentId: M:WinFormsApp1.AppMoveto.#ctor
+  name.vb: New()
+  fullName: WinFormsApp1.AppMoveto.AppMoveto()
+  fullName.vb: WinFormsApp1.AppMoveto.New()
+  nameWithType: AppMoveto.AppMoveto()
+  nameWithType.vb: AppMoveto.New()
+- uid: WinFormsApp1.AppMoveto.#ctor(BOOSE.Canvas)
+  name: AppMoveto(Canvas)
+  href: api/WinFormsApp1.AppMoveto.html#WinFormsApp1_AppMoveto__ctor_BOOSE_Canvas_
+  commentId: M:WinFormsApp1.AppMoveto.#ctor(BOOSE.Canvas)
+  name.vb: New(Canvas)
+  fullName: WinFormsApp1.AppMoveto.AppMoveto(BOOSE.Canvas)
+  fullName.vb: WinFormsApp1.AppMoveto.New(BOOSE.Canvas)
+  nameWithType: AppMoveto.AppMoveto(Canvas)
+  nameWithType.vb: AppMoveto.New(Canvas)
+- uid: WinFormsApp1.AppMoveto.#ctor*
+  name: AppMoveto
+  href: api/WinFormsApp1.AppMoveto.html#WinFormsApp1_AppMoveto__ctor_
+  commentId: Overload:WinFormsApp1.AppMoveto.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: WinFormsApp1.AppMoveto.AppMoveto
+  fullName.vb: WinFormsApp1.AppMoveto.New
+  nameWithType: AppMoveto.AppMoveto
+  nameWithType.vb: AppMoveto.New
+- uid: WinFormsApp1.AppMoveto.Execute
+  name: Execute()
+  href: api/WinFormsApp1.AppMoveto.html#WinFormsApp1_AppMoveto_Execute
+  commentId: M:WinFormsApp1.AppMoveto.Execute
+  fullName: WinFormsApp1.AppMoveto.Execute()
+  nameWithType: AppMoveto.Execute()
+- uid: WinFormsApp1.AppMoveto.Execute*
+  name: Execute
+  href: api/WinFormsApp1.AppMoveto.html#WinFormsApp1_AppMoveto_Execute_
+  commentId: Overload:WinFormsApp1.AppMoveto.Execute
+  isSpec: "True"
+  fullName: WinFormsApp1.AppMoveto.Execute
+  nameWithType: AppMoveto.Execute
+- uid: WinFormsApp1.AppRect
+  name: AppRect
+  href: api/WinFormsApp1.AppRect.html
+  commentId: T:WinFormsApp1.AppRect
+  fullName: WinFormsApp1.AppRect
+  nameWithType: AppRect
+- uid: WinFormsApp1.AppRect.#ctor
+  name: AppRect()
+  href: api/WinFormsApp1.AppRect.html#WinFormsApp1_AppRect__ctor
+  commentId: M:WinFormsApp1.AppRect.#ctor
+  name.vb: New()
+  fullName: WinFormsApp1.AppRect.AppRect()
+  fullName.vb: WinFormsApp1.AppRect.New()
+  nameWithType: AppRect.AppRect()
+  nameWithType.vb: AppRect.New()
+- uid: WinFormsApp1.AppRect.#ctor(BOOSE.Canvas)
+  name: AppRect(Canvas)
+  href: api/WinFormsApp1.AppRect.html#WinFormsApp1_AppRect__ctor_BOOSE_Canvas_
+  commentId: M:WinFormsApp1.AppRect.#ctor(BOOSE.Canvas)
+  name.vb: New(Canvas)
+  fullName: WinFormsApp1.AppRect.AppRect(BOOSE.Canvas)
+  fullName.vb: WinFormsApp1.AppRect.New(BOOSE.Canvas)
+  nameWithType: AppRect.AppRect(Canvas)
+  nameWithType.vb: AppRect.New(Canvas)
+- uid: WinFormsApp1.AppRect.#ctor*
+  name: AppRect
+  href: api/WinFormsApp1.AppRect.html#WinFormsApp1_AppRect__ctor_
+  commentId: Overload:WinFormsApp1.AppRect.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: WinFormsApp1.AppRect.AppRect
+  fullName.vb: WinFormsApp1.AppRect.New
+  nameWithType: AppRect.AppRect
+  nameWithType.vb: AppRect.New
+- uid: WinFormsApp1.AppRect.Execute
+  name: Execute()
+  href: api/WinFormsApp1.AppRect.html#WinFormsApp1_AppRect_Execute
+  commentId: M:WinFormsApp1.AppRect.Execute
+  fullName: WinFormsApp1.AppRect.Execute()
+  nameWithType: AppRect.Execute()
+- uid: WinFormsApp1.AppRect.Execute*
+  name: Execute
+  href: api/WinFormsApp1.AppRect.html#WinFormsApp1_AppRect_Execute_
+  commentId: Overload:WinFormsApp1.AppRect.Execute
+  isSpec: "True"
+  fullName: WinFormsApp1.AppRect.Execute
+  nameWithType: AppRect.Execute
+- uid: WinFormsApp1.CanvasException
+  name: CanvasException
+  href: api/WinFormsApp1.CanvasException.html
+  commentId: T:WinFormsApp1.CanvasException
+  fullName: WinFormsApp1.CanvasException
+  nameWithType: CanvasException
+- uid: WinFormsApp1.CanvasException.#ctor(System.String)
+  name: CanvasException(string)
+  href: api/WinFormsApp1.CanvasException.html#WinFormsApp1_CanvasException__ctor_System_String_
+  commentId: M:WinFormsApp1.CanvasException.#ctor(System.String)
+  name.vb: New(String)
+  fullName: WinFormsApp1.CanvasException.CanvasException(string)
+  fullName.vb: WinFormsApp1.CanvasException.New(String)
+  nameWithType: CanvasException.CanvasException(string)
+  nameWithType.vb: CanvasException.New(String)
+- uid: WinFormsApp1.CanvasException.#ctor*
+  name: CanvasException
+  href: api/WinFormsApp1.CanvasException.html#WinFormsApp1_CanvasException__ctor_
+  commentId: Overload:WinFormsApp1.CanvasException.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: WinFormsApp1.CanvasException.CanvasException
+  fullName.vb: WinFormsApp1.CanvasException.New
+  nameWithType: CanvasException.CanvasException
+  nameWithType.vb: CanvasException.New
+- uid: WinFormsApp1.Form1
+  name: Form1
+  href: api/WinFormsApp1.Form1.html
+  commentId: T:WinFormsApp1.Form1
+  fullName: WinFormsApp1.Form1
+  nameWithType: Form1
+- uid: WinFormsApp1.Form1.#ctor
+  name: Form1()
+  href: api/WinFormsApp1.Form1.html#WinFormsApp1_Form1__ctor
+  commentId: M:WinFormsApp1.Form1.#ctor
+  name.vb: New()
+  fullName: WinFormsApp1.Form1.Form1()
+  fullName.vb: WinFormsApp1.Form1.New()
+  nameWithType: Form1.Form1()
+  nameWithType.vb: Form1.New()
+- uid: WinFormsApp1.Form1.#ctor*
+  name: Form1
+  href: api/WinFormsApp1.Form1.html#WinFormsApp1_Form1__ctor_
+  commentId: Overload:WinFormsApp1.Form1.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: WinFormsApp1.Form1.Form1
+  fullName.vb: WinFormsApp1.Form1.New
+  nameWithType: Form1.Form1
+  nameWithType.vb: Form1.New
+- uid: WinFormsApp1.Form1.Dispose(System.Boolean)
+  name: Dispose(bool)
+  href: api/WinFormsApp1.Form1.html#WinFormsApp1_Form1_Dispose_System_Boolean_
+  commentId: M:WinFormsApp1.Form1.Dispose(System.Boolean)
+  name.vb: Dispose(Boolean)
+  fullName: WinFormsApp1.Form1.Dispose(bool)
+  fullName.vb: WinFormsApp1.Form1.Dispose(Boolean)
+  nameWithType: Form1.Dispose(bool)
+  nameWithType.vb: Form1.Dispose(Boolean)
+- uid: WinFormsApp1.Form1.Dispose*
+  name: Dispose
+  href: api/WinFormsApp1.Form1.html#WinFormsApp1_Form1_Dispose_
+  commentId: Overload:WinFormsApp1.Form1.Dispose
+  isSpec: "True"
+  fullName: WinFormsApp1.Form1.Dispose
+  nameWithType: Form1.Dispose

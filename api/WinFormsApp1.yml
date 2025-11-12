@@ -1,0 +1,65 @@
+### YamlMime:ManagedReference
+items:
+- uid: WinFormsApp1
+  commentId: N:WinFormsApp1
+  id: WinFormsApp1
+  children:
+  - WinFormsApp1.AppCanvas
+  - WinFormsApp1.AppCircle
+  - WinFormsApp1.AppCommandFactory
+  - WinFormsApp1.AppMoveto
+  - WinFormsApp1.AppRect
+  - WinFormsApp1.CanvasException
+  - WinFormsApp1.Form1
+  langs:
+  - csharp
+  - vb
+  name: WinFormsApp1
+  nameWithType: WinFormsApp1
+  fullName: WinFormsApp1
+  type: Namespace
+  assemblies:
+  - WinFormsApp1
+references:
+- uid: WinFormsApp1.AppCanvas
+  commentId: T:WinFormsApp1.AppCanvas
+  href: WinFormsApp1.AppCanvas.html
+  name: AppCanvas
+  nameWithType: AppCanvas
+  fullName: WinFormsApp1.AppCanvas
+- uid: WinFormsApp1.AppCircle
+  commentId: T:WinFormsApp1.AppCircle
+  href: WinFormsApp1.AppCircle.html
+  name: AppCircle
+  nameWithType: AppCircle
+  fullName: WinFormsApp1.AppCircle
+- uid: WinFormsApp1.AppCommandFactory
+  commentId: T:WinFormsApp1.AppCommandFactory
+  href: WinFormsApp1.AppCommandFactory.html
+  name: AppCommandFactory
+  nameWithType: AppCommandFactory
+  fullName: WinFormsApp1.AppCommandFactory
+- uid: WinFormsApp1.AppMoveto
+  commentId: T:WinFormsApp1.AppMoveto
+  href: WinFormsApp1.AppMoveto.html
+  name: AppMoveto
+  nameWithType: AppMoveto
+  fullName: WinFormsApp1.AppMoveto
+- uid: WinFormsApp1.AppRect
+  commentId: T:WinFormsApp1.AppRect
+  href: WinFormsApp1.AppRect.html
+  name: AppRect
+  nameWithType: AppRect
+  fullName: WinFormsApp1.AppRect
+- uid: WinFormsApp1.CanvasException
+  commentId: T:WinFormsApp1.CanvasException
+  href: WinFormsApp1.CanvasException.html
+  name: CanvasException
+  nameWithType: CanvasException
+  fullName: WinFormsApp1.CanvasException
+- uid: WinFormsApp1.Form1
+  commentId: T:WinFormsApp1.Form1
+  href: WinFormsApp1.Form1.html
+  name: Form1
+  nameWithType: Form1
+  fullName: WinFormsApp1.Form1
